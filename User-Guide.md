@@ -31,10 +31,10 @@ You can easily traverse using the sidebar on the left side of the application.
 _Create Short Descriptions of Features_ 
  
 ### Inventory Management & Shopping List Management
-Click [here]() to learn more
+Click [here](Inventory-Management-&-Shopping-List-Management) to learn more
 
 ### BMR Calculator
-Click [here]() to learn more
+Click [here](BMR-Calculator) to learn more
 
 
 
