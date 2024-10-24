@@ -9,8 +9,6 @@
 	* [Shopping List Management](#Shopping-List-Management)
 	* [BMR Calculator](#BMR-Calculator)
 
-## Installation
-
 ## Signing Up
 
 ## Logging In
