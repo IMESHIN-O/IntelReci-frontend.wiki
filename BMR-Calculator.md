@@ -1,7 +1,7 @@
 This section is a guide for the BMR Calculator and a list of recipes that can be generated.
 
 ## What is BMR?
-BMR is short for basal metabolic rate. It's basically the amount of energy you need to function while in a resting state. The reason why we use BMR is because it accounts for at worst half but generally the majority of daily energy. The menus given based on your BMR should provide sufficient  energy for your daily needs. In this application we approximate BMR  by using your age, gender and body size (weight and height). 
+BMR is short for basal metabolic rate. It's basically the amount of energy you need to function while in a resting state. The reason why we use BMR is because it accounts for at worst half but generally the majority of daily energy. Thus our BMR-based menus should provide sufficient energy for your daily needs. In this application we approximate BMR by using your age, gender and some body characteristics (weight and height). 
 ## BMR Calculator 
 
 
@@ -13,7 +13,7 @@ BMR is short for basal metabolic rate. It's basically the amount of energy you n
 
 
 
->Your approximate BMR and recommended daily calorie intake is generated based off the provided data and a menu is given to help you reach the calorie intake goal
+>Your approximate BMR and recommended daily calorie intake is generated based off the provided data and a menu is given to help you reach the calorie intake goal.
 
 ![](https://i.imgur.com/aaTEhJr.png)
 
