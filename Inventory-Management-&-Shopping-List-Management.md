@@ -9,7 +9,7 @@ On this page is a guide to the Inventory Management and Shopping List features. 
 
 ![](https://i.imgur.com/S2mbcBf.png)
 
->If you entered the wrong weight for the item use the edit action.
+>If you entered the wrong weight for the item, you can use the edit action to change it.
 
 ![](https://i.imgur.com/jj1od7o.png)
 
