@@ -1,6 +1,5 @@
 # About
-Our Kitchen Inventory Management System is a web application accessible on both mobile devices and PC. Easily track current ingredients' quantity and expiration dates and create a shopping list. This application also generates recipes based on some of your physical/biological characteristics.
-
+Our Kitchen Inventory Management System is a web application accessible on both mobile devices and PC. Easily track current ingredients' quantity and expiration dates and create a shopping list. This application also provides assistance with meal planning by giving a recommended daily calorie intake based on some of your physical/biological characteristics and recipes to attain that goal. 
 ## Table of Contents
 * [Getting Started](#Getting-Started)
     * [Signing Up](#Signing-up)
@@ -12,9 +11,8 @@ Our Kitchen Inventory Management System is a web application accessible on both 
 * [Future Improvements](#Future-Improvements)
 
 ## Getting Started 
-
+>__Click on a step to display an image of how it's done.__ 
 ### Signing Up
-__Click on a step to show an image of how it's done.__ 
 <details> 
 <summary>1. Click the register button located in the login screen below </summary> 
 <br>
@@ -30,7 +28,7 @@ __Click on a step to show an image of how it's done.__
 </details>
 
 <details>
-<summary>3. Click register. If done correctly you will receive a "user xxx has been registered" message. You should be automatically redirected back to the login screen(?).</summary> 
+<summary>3. Click register. If done correctly you will receive a "user xxx registered successfully" message. Head back to the previous screen to log in.</summary> 
 <br>
 
 ![](https://i.imgur.com/NZVHSRo.png) 
