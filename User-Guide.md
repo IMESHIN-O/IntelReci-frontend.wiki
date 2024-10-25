@@ -1,5 +1,5 @@
 # About
-Our Kitchen Inventory Management System is a web application accessible on both mobile devices and PC. Easily track current ingredients' quantity and expiration dates and create a shopping list. This application also provides assistance with meal planning by giving a recommended daily calorie intake based on some of your physical/biological characteristics and recipes to attain that goal. 
+Our Kitchen Inventory Management System is a web application accessible on both mobile devices and PC. Easily track current ingredients' quantity and expiration dates and create a shopping list. This application also provides assistance with meal planning by giving a recommended daily calorie intake based on some of your physical/biological characteristics and recommending a set of recipes to attain that goal. 
 ## Table of Contents
 * [Getting Started](#Getting-Started)
     * [Signing Up](#Signing-up)
